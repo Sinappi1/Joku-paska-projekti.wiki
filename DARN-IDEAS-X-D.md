@@ -1,0 +1,15 @@
+- 2D BattleRoyale RPG # Koska 2D Battle Royale on paras.
+- Microtransactions
+- Loot Box systeemi
+- Politically Correct paskaa
+- Tahalleen parodioi SJWeitä.
+- Voit syödä multaa.
+- Anime tiddies, jotka painaa xd
+- Ironic Maymays
+- Ärsyttävää Royalty Free Ukulele musiikkia
+- "Levels"
+- Perk tree systeemi joka on täysin turha
+- Competetive Ranking. Kaikki paitsi paras on "Roska 1-99" ja paras on "ULTIMATE GRAND MASTER GENERAL OVERLORD EBIN"
+- Vision Systeemi, eli et näe seinien läpi.
+- Vodka löytyy Lootboxista
+- 
